@@ -47,7 +47,7 @@ Image digests, container list and source commits are in [data/stack-versions.txt
 
 Needs Docker, Compose v2.24+, Go 1.25+ and Foundry's `cast`.
 
-Check 1. These commands are adapted from the ones I ran in WSL2, so folder names may need adjusting.
+Check 1. I re-ran these exact commands from a fresh clone of this repo on 20 Dec 2026 (WSL2 Ubuntu, Docker 29.9.3) and got the same `-32007` refusal.
 
 ```bash
 docker run --rm -u $(id -u) -v $PWD/besu:/w -w /w hyperledger/besu:26.12.0 \
