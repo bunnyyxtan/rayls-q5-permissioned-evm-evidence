@@ -1,6 +1,6 @@
 # Who offers permissioned EVM networks for banks? Evidence for two local checks
 
-Scripts and raw output behind the article [Who offers permissioned EVM networks for banks?](https://medium.com/@bunnyyxtan/24db69c33082).
+Scripts and raw output behind the article [Who offers permissioned EVM networks for banks?](https://medium.com/@bunnyyxtan/who-offers-permissioned-evm-networks-for-banks-24db69c33082).
 
 **Short answer.** Banks can run permissioned EVM software themselves (Hyperledger Besu, Rayls Sovereign, Avalanche L1s, Polygon CDK), buy it managed (Kaleido, ZKsync Prividium), or join a network one operator runs (a Rayls Private Network). The main difference between them is where the permission check sits. This repo tests two of those checks on one machine.
 
