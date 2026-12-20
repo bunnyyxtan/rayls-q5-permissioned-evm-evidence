@@ -1,0 +1,33 @@
+== Rayls Private Network Hub  rpc=http://127.0.0.1:3445  run=2026-12-20T13:48:58Z
+web3_clientVersion: {"jsonrpc":"2.0","id":1,"result":"besu/v24.1.2/linux-x86_64/openjdk-java-17"}
+eth_chainId: {"jsonrpc":"2.0","id":1,"result":"0x539"}
+eth_blockNumber: {"jsonrpc":"2.0","id":1,"result":"0x45a"}
+ParticipantStorage: 0x202CCe504e04bEd6fC0521238dDf04Bc9E8E15aB
+-- registered participants (chainId, role, status, ownerId, name, createdAt, updatedAt, allowedToBroadcast)
+   role: 0 participant / 1 issuer / 2 auditor (enum order in ParticipantStructs). status: 0 new / 1 active / 2 inactive / 3 frozen
+[(999, 2, 1, "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266", "Auditor", 1797773479 [1.797e9], 1797773479 [1.797e9], true), (12345 [1.234e4], 1, 1, "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266", "Participant-12345", 1797773481 [1.797e9], 1797773481 [1.797e9], true), (12346 [1.234e4], 1, 1, "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266", "Participant-12346", 1797773481 [1.797e9], 1797774483 [1.797e9], true)]
+verifyParticipant(999): true
+verifyParticipant(12345): true
+verifyParticipant(12346): true
+-- an unregistered chain id (424242)
+verifyParticipant(424242): false
+validateParticipantStatus(424242): {"jsonrpc":"2.0","id":1,"error":{"code":-32000,"message":"Execution reverted: ParticipantCore: Participant not registered","data":"0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000002b5061727469636970616e74436f72653a205061727469636970616e74206e6f742072656769737465726564000000000000000000000000000000000000000000"}}
+-- operator status test on member 12346
+before: verifyParticipant(12346)=true
+status               1 (success)
+transactionHash      0xde6ca91bdd975c0c1245961a3f6cc17a48a0547963c25fa2fe9e14a6c1568ec2
+after INACTIVE: verifyParticipant(12346)=false
+after INACTIVE: validateParticipantStatus(12346): {"jsonrpc":"2.0","id":1,"error":{"code":-32000,"message":"Execution reverted: ParticipantCore: Participant not in an active status"
+member chain 12345: ParticipantStorage copy 0x0E801D84Fa97b50751Dbf25036d067dCf18858bF, MessageSender.participantValidator() 0x0E801D84Fa97b50751Dbf25036d067dCf18858bF
+member chain 12345, route 12345 -> 12346 blocked after 4s: 0x31d464a8000000000000000000000000000000000000000000000000000000000000303a = ParticipantStorageReplicaV1__ParticipantNotActive(12346)
+status               1 (success)
+transactionHash      0x9b14e616a96f276546fb26b0210af200bdaf4292e3957552083215f930308a21
+after ACTIVE again: verifyParticipant(12346)=true
+member chain 12345, route 12345 -> 12346 open again after 4s: 0x
+non-operator (0xd56C4e0A8D10360297Dd01dfF6bea340E5b3fe6a) tries updateStatus:
+  simulated: {"jsonrpc":"2.0","id":1,"error":{"code":-32000,"message":"Execution reverted","data":"0xbb34f40c000000000000000000000000d56c4e0a8d10360297dd01dff6bea340e5b3fe6a"}}
+  0xbb34f40c = RaylsAccessManaged__Unauthorized(address)
+status               0 (failed)
+transactionHash      0x28b35d69112cc6906a0e28f3101364b8a612b08ef84d22c62578c3de2eed58bc
+after non-operator attempt: verifyParticipant(12346)=true
+== done 2026-12-20T13:49:09Z  saved data/hub-2026-12-20T13-48Z.txt

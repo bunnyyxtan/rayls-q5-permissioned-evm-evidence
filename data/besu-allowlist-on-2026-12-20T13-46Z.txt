@@ -1,0 +1,17 @@
+== besu-allowlist-on  rpc=http://127.0.0.1:8555  run=2026-12-20T13:46:22Z
+web3_clientVersion: "besu/v26.12.0/linux-x86_64/openjdk-java-25"
+eth_chainId: "0x539"
+eth_gasPrice: "0x0"
+eth_blockNumber: "0x215"
+funded account: 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 balance: 199999999999999999999
+fresh account: 0x2a2ABc72473f004248c065a2543815CB7ac38272 balance: 0
+-- 1 funded account, gas price 0, send 1 wei
+blockNumber          534
+gasUsed              21000
+status               1 (success)
+transactionHash      0x6b2ee102d8662f59baaca4890c2cef3fc253b45d6243b93442bf972e436b71d2
+-- 2 fresh account, gas price 0, send 1 wei
+Error: server returned an error response: error code -32007: Sender account not authorized to send transactions
+-- 3 fresh account deploys a 1-byte contract
+Error: server returned an error response: error code -32007: Sender account not authorized to send transactions
+== done 2026-12-20T13:46:23Z  saved data/besu-allowlist-on-2026-12-20T13-46Z.txt

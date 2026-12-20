@@ -1,0 +1,24 @@
+== besu-allowlist-off  rpc=http://127.0.0.1:8555  run=2026-12-20T13:47:43Z
+web3_clientVersion: "besu/v26.12.0/linux-x86_64/openjdk-java-25"
+eth_chainId: "0x539"
+eth_gasPrice: "0x0"
+eth_blockNumber: "0x238"
+funded account: 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 balance: 199999999999999999998
+fresh account: 0xC0C6352A38bb2c84C0B12a80Be98461148347E18 balance: 0
+-- 1 funded account, gas price 0, send 1 wei
+blockNumber          570
+gasUsed              21000
+status               1 (success)
+transactionHash      0x3212c08997d700e02c022365aa69b1f6ef2274b784fb52d37182691f5b76681f
+-- 2 fresh account, gas price 0, send 1 wei
+blockNumber          571
+gasUsed              21000
+status               1 (success)
+transactionHash      0xf463dd3ff7df4225a6410d6e259d9cc7a6603987b45cf36796a8a9b1fddb9c2d
+-- 3 fresh account deploys a 1-byte contract
+blockNumber          572
+contractAddress      0x37c20AECf1176B737597D7177517b8a0003F0FEB
+gasUsed              53277
+status               1 (success)
+transactionHash      0x00b39de6633de57c544f1a95a64a9e025c6ec371aac279e419789190ba9a14cc
+== done 2026-12-20T13:47:50Z  saved data/besu-allowlist-off-2026-12-20T13-47Z.txt

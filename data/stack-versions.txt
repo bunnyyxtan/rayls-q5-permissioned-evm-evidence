@@ -1,0 +1,42 @@
+recorded 2026-12-20T13:42:21Z
+-- images (repo:tag digest)
+hyperledger/besu:26.12.0 sha256:f8b997b49294793dde8b44cd7edc8b248f5f6ca27a1e990ea047578507128cea
+public.ecr.aws/w0k9o1t3/rayls-demo/rayls-audit-explorer:latest sha256:115a157b7b2d1d6195fc15ef7b0d73a3e76aed4cd235cf038f5d5a9bad6c96f3
+public.ecr.aws/w0k9o1t3/rayls-demo/rayls-contracts:latest sha256:2d11c35434cbea4e5ae606c04f91fbe7518b71c5c65973a429d466291a3b879d
+public.ecr.aws/w0k9o1t3/rayls-demo/rayls-governance-api:latest sha256:07a2d4484be2a196350eec2c52680667007e6badf8ace9697245705b8c4335bf
+public.ecr.aws/w0k9o1t3/rayls-demo/rayls-governance-flagger:latest sha256:4a931ab33c06b8967097184d9ac7317c5bea44578d5c4248e150a0b838b31d04
+public.ecr.aws/w0k9o1t3/rayls-demo/rayls-governance-listener:latest sha256:b855e0444f45281581d79ff19b4a2bf102f0054dabc26a293c2b3fc20c16faf6
+public.ecr.aws/w0k9o1t3/rayls-demo/rayls-kos:latest sha256:52734b37fa920f29323b96b779cbb39866b85fbdd0ea70a30b2107c16109da5e
+public.ecr.aws/w0k9o1t3/rayls-demo/rayls-nats:latest sha256:c534333e55890d0c70882bd4092ddb0ece95c3910a285d0b23baf7eb5c9486ba
+public.ecr.aws/w0k9o1t3/rayls-demo/rayls-privacy-axyl:latest sha256:375b0f88a3bdcdcaeed130b369c8f5ab618a737ddbb4525693b95c7440d8f1e6
+public.ecr.aws/w0k9o1t3/rayls-demo/rayls-private-network-hub:latest sha256:a5c7253880470f56a68803ea7c3836d374e8997a8b1baf88253fc9039ad4c953
+public.ecr.aws/w0k9o1t3/rayls-demo/rayls-proof-api:latest sha256:794e6742ac61aa080b202dbc8ebe85e8ed92f62f95ded1c5ae39ff005d93f29a
+public.ecr.aws/w0k9o1t3/rayls-demo/rayls-pubrelayer:latest sha256:cffacd4e5f6ff12716575c6a59716bd78abcac3b7d648d3f4114ae41df075dc4
+public.ecr.aws/w0k9o1t3/rayls-demo/rayls-relayer:latest sha256:5dce19f7ee2b111d2e684b4893987c1adddb7fa1df210822d94246fe1f751149
+-- running containers
+besu-open hyperledger/besu:26.12.0
+full-audit-explorer-1 public.ecr.aws/w0k9o1t3/rayls-demo/rayls-audit-explorer:latest
+full-contracts-1 public.ecr.aws/w0k9o1t3/rayls-demo/rayls-contracts:latest
+full-governance-api-1 public.ecr.aws/w0k9o1t3/rayls-demo/rayls-governance-api:latest
+full-governance-flagger-1 public.ecr.aws/w0k9o1t3/rayls-demo/rayls-governance-flagger:latest
+full-governance-listener-1 public.ecr.aws/w0k9o1t3/rayls-demo/rayls-governance-listener:latest
+full-kos-a-1 public.ecr.aws/w0k9o1t3/rayls-demo/rayls-kos:latest
+full-kos-b-1 public.ecr.aws/w0k9o1t3/rayls-demo/rayls-kos:latest
+full-nats-1 public.ecr.aws/w0k9o1t3/rayls-demo/rayls-nats:latest
+full-postgres-1 postgres:17.3-bookworm
+full-privacy-node-a-1 public.ecr.aws/w0k9o1t3/rayls-demo/rayls-privacy-axyl:latest
+full-privacy-node-b-1 public.ecr.aws/w0k9o1t3/rayls-demo/rayls-privacy-axyl:latest
+full-private-network-hub-1 public.ecr.aws/w0k9o1t3/rayls-demo/rayls-private-network-hub:latest
+full-proofs-api-1 public.ecr.aws/w0k9o1t3/rayls-demo/rayls-proof-api:latest
+full-public-chain-1 public.ecr.aws/w0k9o1t3/rayls-demo/rayls-privacy-axyl:latest
+full-pubrelayer-a-1 public.ecr.aws/w0k9o1t3/rayls-demo/rayls-pubrelayer:latest
+full-pubrelayer-b-1 public.ecr.aws/w0k9o1t3/rayls-demo/rayls-pubrelayer:latest
+full-relayer-a-1 public.ecr.aws/w0k9o1t3/rayls-demo/rayls-relayer:latest
+full-relayer-b-1 public.ecr.aws/w0k9o1t3/rayls-demo/rayls-relayer:latest
+-- source repos checked out
+raylsnetwork/rayls-sovereign-cli c356f9211b168c643d8f25d26df709af7dc4dd92 2026-08-26
+raylsnetwork/rayls-sovereign-contracts ed8863885c8ed5d5d317d47a34c063907192687a 2026-10-15
+raylsnetwork/axyl 6020d2c221af1c61f3d24ff46316eca119f54663 2026-12-18
+-- tools
+cast Version: 1.7.1-dev
+docker 29.9.3
