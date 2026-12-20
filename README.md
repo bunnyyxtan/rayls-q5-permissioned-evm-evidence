@@ -1,6 +1,6 @@
 # Who offers permissioned EVM networks for banks? Evidence for two local checks
 
-Scripts and raw output behind the article [Who offers permissioned EVM networks for banks?](ARTICLE_LINK).
+Scripts and raw output behind the article "Who offers permissioned EVM networks for banks?" (Medium link added once published).
 
 **Short answer.** Banks can run permissioned EVM software themselves (Hyperledger Besu, Rayls Sovereign, Avalanche L1s, Polygon CDK), buy it managed (Kaleido, ZKsync Prividium), or join a network one operator runs (a Rayls Private Network). The main difference between them is where the permission check sits. This repo tests two of those checks on one machine.
 
@@ -47,7 +47,7 @@ Image digests, container list and source commits are in [data/stack-versions.txt
 
 Needs Docker, Compose v2.24+, Go 1.25+ and Foundry's `cast`.
 
-Check 1. I re-ran these exact commands from a fresh clone of this repo on 20 Dec 2026 (WSL2 Ubuntu, Docker 29.9.3) and got the same `-32007` refusal.
+Check 1. I re-ran these steps from a fresh clone of this repo on 20 Dec 2026 (WSL2 Ubuntu, Docker 29.9.3) and got the same `-32007` refusal.
 
 ```bash
 docker run --rm -u $(id -u) -v $PWD/besu:/w -w /w hyperledger/besu:26.12.0 \
